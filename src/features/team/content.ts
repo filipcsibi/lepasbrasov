@@ -29,7 +29,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: "miruna-s",
-    name: "Miruna Elena Serban",
+    name: "Miruna Elena Șerban",
     role: "sales",
     photo: "/media/team/miruna-s-portrait.jpg",
   },
