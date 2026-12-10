@@ -168,7 +168,7 @@
         "title": "LEPAS L6 – precomandă la preț de lansare în Brașov",
         "description": "Noul LEPAS L6: SUV compact plug-in hybrid de 279 CP, până la 92 km electric și 1.058 km autonomie combinată (WLTP). Preț de lansare 35.990 € cu TVA, la LEPAS Brașov."
       },
-      "eyebrow": "Precomenzi deschise · până la 30 noiembrie 2026",
+      "eyebrow": "Precomenzi deschise",
       "title": "Noul LEPAS L6, la preț de lansare",
       "subtitle": "SUV compact plug-in hybrid de 279 CP, cu până la 92 km electric și 1.058 km autonomie combinată. Cere oferta la LEPAS Brașov.",
       "cta": "Vreau oferta de lansare",
@@ -177,7 +177,7 @@
         "subtitle": "Durează 30 de secunde. Fără nicio obligație.",
         "submit": "Vreau oferta de lansare"
       },
-      "trust": ["Fără nicio obligație", "Te sunăm noi cu toate detaliile", "Preț de lansare până la 30 noiembrie"],
+      "trust": ["Fără nicio obligație", "Te sunăm noi cu toate detaliile", "Preț de lansare"],
       "stats": [
         {
           "value": "279 CP",
@@ -217,7 +217,7 @@
       ],
       "galleryTitle": "LEPAS L6 în imagini",
       "offerTitle": "Ofertă de precomandă",
-      "offerText": "Versiunea Elegance. Preț valabil pentru precomenzi între 6 octombrie și 30 noiembrie 2026, cu un avans de 1.000 €.",
+      "offerText": "Versiunea Elegance. Preț de lansare pentru precomenzi, cu un avans de 1.000 €.",
       "details": "",
       "steps": {
         "title": "Cum funcționează",
@@ -240,10 +240,6 @@
         {
           "q": "Cât costă LEPAS L6?",
           "a": "Prețul de lansare este 35.990 € cu TVA, față de prețul de listă de 39.990 € cu TVA, pentru versiunea Elegance."
-        },
-        {
-          "q": "Până când este valabil prețul de lansare?",
-          "a": "Pentru precomenzile făcute între 6 octombrie și 30 noiembrie 2026."
         },
         {
           "q": "Ce presupune precomanda?",

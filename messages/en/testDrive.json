@@ -168,7 +168,7 @@
         "title": "LEPAS L6 – pre-order at the launch price in Brașov",
         "description": "The new LEPAS L6: a 279 hp compact plug-in hybrid SUV with up to 92 km electric and 1,058 km combined range (WLTP). Launch price €35,990 incl. VAT at LEPAS Brașov."
       },
-      "eyebrow": "Pre-orders open · until 30 November 2026",
+      "eyebrow": "Pre-orders open",
       "title": "The new LEPAS L6, at the launch price",
       "subtitle": "A 279 hp compact plug-in hybrid SUV with up to 92 km electric and 1,058 km combined range. Ask LEPAS Brașov for the offer.",
       "cta": "Get the launch offer",
@@ -177,7 +177,7 @@
         "subtitle": "Takes 30 seconds. No obligation.",
         "submit": "Get the launch offer"
       },
-      "trust": ["No obligation", "We call you with all the details", "Launch price until 30 November"],
+      "trust": ["No obligation", "We call you with all the details", "Launch price"],
       "stats": [
         {
           "value": "279 hp",
@@ -217,7 +217,7 @@
       ],
       "galleryTitle": "LEPAS L6 in pictures",
       "offerTitle": "Pre-order offer",
-      "offerText": "Elegance version. Price valid for pre-orders between 6 October and 30 November 2026, with a €1,000 deposit.",
+      "offerText": "Elegance version. Launch price for pre-orders, with a €1,000 deposit.",
       "details": "",
       "steps": {
         "title": "How it works",
@@ -240,10 +240,6 @@
         {
           "q": "How much is the LEPAS L6?",
           "a": "The launch price is €35,990 incl. VAT, against a list price of €39,990 incl. VAT, for the Elegance version."
-        },
-        {
-          "q": "Until when is the launch price valid?",
-          "a": "For pre-orders placed between 6 October and 30 November 2026."
         },
         {
           "q": "What does pre-ordering involve?",
